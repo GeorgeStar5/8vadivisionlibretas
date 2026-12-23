@@ -1,0 +1,17 @@
+<div id="main-layout">
+
+    <app-mainbar
+        (loginRequested)="openLoginForm()">
+    </app-mainbar>
+
+    <div id="main-content">
+        <router-outlet></router-outlet>
+    </div>
+
+</div>
+
+@if (showLoginForm) {
+    <app-loginform
+        (close)="closeLoginForm()">
+    </app-loginform>
+}
